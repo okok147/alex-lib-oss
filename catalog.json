@@ -1,0 +1,10 @@
+{
+  "review-patch": {
+    "description": "Review a patch for regressions and missing tests.",
+    "sha256": "39b2544b6582cd6f9d60c92af7b1f7b2265df741973edaa594fbf3c0f64279f2"
+  },
+  "triage-bug": {
+    "description": "Reduce a bug report to a reproducible test case.",
+    "sha256": "132fd7aebb76de9c27ecf99e869e602d75c9268f9851505aa8c55e7b8af6c271"
+  }
+}
